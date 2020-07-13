@@ -8,7 +8,7 @@
 **Settings:**
 * Baud rate 115200
 * Flash size 1MB _(megabyte)_ or 8mbit _(megabit)_
-* **Flash Mode DUOT**
+* **Flash Mode DOUT**
 * 0x0000 rboot.bin
 * 0x1000 blank_config.bin
 * 0x2000 main.bin
@@ -23,7 +23,7 @@
 * Erase flash - yes
 * Baud rate 115200
 * Flash size 1MB _(megabyte)_ or 8mbit _(megabit)_
-* **Flash Mode DUOT**
+* **Flash Mode DOUT**
 * File: main.bin
 * 40MHz
 
