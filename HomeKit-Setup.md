@@ -17,14 +17,13 @@ _**Note:** If the given password is wrong, you can Reset the Wi-fi settings by h
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.
 
 <br/><br/>
-~~Default  HomeKit code is `249-33-605`~~
- **Until the first release the default HomeKit code is `111-11-111`**
+Default  HomeKit code is `249-33-605`
 <br/>
 <br/>
 Also You can scan this HomeKit QR code:
 
 <br/>
-<img src="https://github.com/HomeKidd/Homekit-WS2812B-controller/raw/master/Images/magichome_qrcode.png" width="200"> <br/>
+<img src="https://github.com/HomeKidd/HomeKit-MagicHome-LED-controller-Elgato-Eve-Light-Strip/raw/master/Images/magichome_qrcode.png" width="200"> <br/>
 
 <br/>
 
